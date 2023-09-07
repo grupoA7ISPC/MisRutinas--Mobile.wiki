@@ -2,6 +2,8 @@
 
 **Repositorio Proyecto Web**: https://github.com/grupoA7ISPC/ProyectoISPCGrupo55
 
+🟡 Por cada Sprint hay una página creada en esta Wiki, contienen registros de las reuniones del Scrum Team.
+
 ## 🛠 Developer Team
 * [Esteban Martins](https://github.com/estebanmartins)
 * [Federico Ocaranza](https://github.com/fede9087)
