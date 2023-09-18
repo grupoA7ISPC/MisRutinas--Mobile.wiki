@@ -4,7 +4,7 @@ _Por motivos laborales y personales individuales, el equipo no puede coordinar u
 * Leída de requerimientos del Sprint 1.
 * Revisión de Historias de Usuarios y Requerimientos.
 * Asignación de TK.
-* Creación de Activitys proyecto Figma.
+* Creación de primeras Activitys proyecto Figma.
 
 ![image](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/107326897/22129556-38d4-4620-a19d-9ce286439294)
 
