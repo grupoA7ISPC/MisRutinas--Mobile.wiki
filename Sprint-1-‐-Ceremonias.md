@@ -1,4 +1,4 @@
-Por motivos laborales y personales individuales, el equipo no puede coordinar un sprint diario por día. Se buscará como mínimo una reunión por semana, que aporte el mismo valor que una reunión diaria, para su posterior registro.
+_Por motivos laborales y personales individuales, el equipo no puede coordinar un daily sprint por día. Se buscará como mínimo una reunión por semana, que aporte el mismo valor que una Reunión diaria, para su posterior registro._
 
 ## 10 de septiembre de 2023:
 * Leída de requerimientos del Sprint 1.
@@ -10,7 +10,8 @@ Por motivos laborales y personales individuales, el equipo no puede coordinar un
 
 ![image](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/107326897/694fe9be-88f6-4c17-b64d-309563641bcc)
 
-![image](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/107326897/9d10b31d-8502-42db-a0bb-b211d2cae7d5)
+![image](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/107326897/73b2fcb1-c842-4b7e-9b3b-1c756648fc51)
+__
 
 
 
