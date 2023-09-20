@@ -13,6 +13,15 @@ _Por motivos laborales y personales individuales, el equipo no puede coordinar u
 ![image](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/107326897/73b2fcb1-c842-4b7e-9b3b-1c756648fc51)
 __
 
+<!-- 
+## DíaX:
+
+* ítem
+* ítem
+* ítem
+
+![Captura de pantalla](url)
+-->
 
 
 
