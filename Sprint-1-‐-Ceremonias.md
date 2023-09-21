@@ -19,7 +19,8 @@ __
 * Modificación del documento IEEE (Propósito, Alcance, Requisitos, Historias de Usuario)
 * Trabajo en distintas TK (Figma, diagramas)
 
-![Captura de pantalla](url)
+![image](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/106456645/e433555f-a275-49b5-8b45-7f2d03fb14c8)
+
 
 
 <!-- 
