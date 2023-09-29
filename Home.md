@@ -1,8 +1,8 @@
-**Links rápidos:**
+### **Links rápidos:**
 
-* [Drive](https://drive.google.com/drive/folders/1KSxO8WYInCxlcSOqOfBJ49xjyVdjnWoU)
-* [Documento IEEE830](https://docs.google.com/document/d/1DHQBTcvfBMGi3Jwkac-b8a7J1RoCiJFA9XE7HVDCu9Q/edit?usp=sharing)
-* [Prototipo Figma]()
+* [Drive](https://drive.google.com/drive/folders/1KSxO8WYInCxlcSOqOfBJ49xjyVdjnWoU) (diagramas, documentos, material compartido)
+* [Documento IEEE830](https://docs.google.com/document/d/1DHQBTcvfBMGi3Jwkac-b8a7J1RoCiJFA9XE7HVDCu9Q/edit?usp=sharing) (en Drive)
+* [Prototipo Figma](https://www.figma.com/proto/UsWj1IzNfBLdwIz1AxPT06/MisRutinas-Mobile?page-id=0%3A1&node-id=12-2&starting-point-node-id=12%3A2&mode=design&t=fDnL95bMyiwXV6jZ-1)
 * [Repositorio Proyecto Web](https://github.com/grupoA7ISPC/ProyectoISPCGrupo55)
 
 🟡 Por cada Sprint hay una página creada en esta Wiki, contienen registros de las reuniones del Scrum Team.
