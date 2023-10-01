@@ -1,7 +1,7 @@
 ### **Links rápidos:**
 
-* [Documento IEEE830](https://docs.google.com/document/d/1DHQBTcvfBMGi3Jwkac-b8a7J1RoCiJFA9XE7HVDCu9Q/edit?usp=sharing) (en Drive)
-* [Vídeo explicatorio app Sprint 1](https://drive.google.com/drive/u/0/folders/1BER7kci8fE37tAtbAtFta4-wLJJdFyr4) (en Drive)
+* [DOCUMENTO IEEE830](https://docs.google.com/document/d/1DHQBTcvfBMGi3Jwkac-b8a7J1RoCiJFA9XE7HVDCu9Q/edit?usp=sharing) (en Drive)
+* [VÍDEO EXPLICATORIO APP SPRINT 1](https://drive.google.com/drive/u/0/folders/1BER7kci8fE37tAtbAtFta4-wLJJdFyr4) (en Drive)
 * [Drive](https://drive.google.com/drive/folders/1KSxO8WYInCxlcSOqOfBJ49xjyVdjnWoU) (diagramas, documentos, material compartido)
 * [Prototipo Figma](https://www.figma.com/proto/UsWj1IzNfBLdwIz1AxPT06/MisRutinas-Mobile?page-id=0%3A1&node-id=12-2&starting-point-node-id=12%3A2&mode=design&t=fDnL95bMyiwXV6jZ-1) y [Diseño Figma](https://www.figma.com/file/UsWj1IzNfBLdwIz1AxPT06/MisRutinas-Mobile?type=design&node-id=0%3A1&mode=design&t=BBugyKgSf5fjIjb9-1)
 * [Repositorio Proyecto Web](https://github.com/grupoA7ISPC/ProyectoISPCGrupo55)
