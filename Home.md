@@ -1,4 +1,4 @@
-### **Links rápidos:**
+## **Links rápidos:**
 
 * [DOCUMENTO IEEE830](https://docs.google.com/document/d/1DHQBTcvfBMGi3Jwkac-b8a7J1RoCiJFA9XE7HVDCu9Q/edit?usp=sharing) (en Drive)
 * [VÍDEO EXPLICATORIO APP SPRINT 1](https://drive.google.com/drive/u/0/folders/1BER7kci8fE37tAtbAtFta4-wLJJdFyr4) (en Drive)
