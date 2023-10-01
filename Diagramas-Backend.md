@@ -8,3 +8,8 @@ Link: [Ir al diagrama de casos de uso en app.diagrams.net](https://app.diagrams.
 ## Diagrama Entidad Relación (DER):
 ![Diagrama Entidad Relación (DER)](https://github.com/grupoA7ISPC/MisRutinas--Mobile/blob/develop/documents/DER.jpg)
 Link: [Ir al diagrama entidad relación en app.diagrams.net](https://app.diagrams.net/#G1Rko5lT4EdcIuHY0yNwhu7wBHAgjdu1Qk)
+
+***
+
+## Modelo Relacional:
+![Modelo Relacional](https://github.com/grupoA7ISPC/MisRutinas--Mobile/blob/develop/documents/Modelo%20Relacional.png)
