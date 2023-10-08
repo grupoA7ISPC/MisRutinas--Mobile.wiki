@@ -30,6 +30,15 @@ __
 
 ![27-09](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/106170952/2dd985ed-b802-43ec-a737-1524f69412c6)
 
+## 1 de Octubre:
+
+* Se debate y termina el refinamiento el documento IEEE 830. 
+* Se asignan tareas de urgencia para cerrar el Sprint.
+* Se comenta las complicaciones a lo largo del Sprint para tener en cuenta en Sprint 2.
+* Se hace merge de todo el trabajo develop > main.
+
+![1-10](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/106170952/7033469f-5445-4ffe-a49f-6c9f7c218284)
+
 <!-- 
 ## DíaX:
 
