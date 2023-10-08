@@ -13,3 +13,9 @@ Link: [Ir al diagrama entidad relación en app.diagrams.net](https://app.diagram
 
 ## Modelo Relacional:
 ![Modelo Relacional](https://github.com/grupoA7ISPC/MisRutinas--Mobile/blob/develop/documents/Modelo%20Relacional.png)
+
+***
+
+### Diagrama de Clases:
+![Diagrama de Clases](https://github.com/grupoA7ISPC/MisRutinas--Mobile/blob/main/documents/DiagramaDeClases.jpg)
+Link: [Ir al diagrama de clases en app.diagrams.net](https://app.diagrams.net/#G1GLkvtrM10WT5DtDx8YmFSCiwCf5O6RSe)
