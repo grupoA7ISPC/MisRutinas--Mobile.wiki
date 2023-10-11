@@ -4,8 +4,8 @@
 * Planeamiento y subdivisión de tareas a completar en el sprint 2.
 * Creación y asignación de TK para CRUD básico funcional
 
+![screenshot](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/106170952/3702f6ea-37cc-4ee0-9326-d342a8bfbfde)
 
-![screenshot](https://github.com/estebanmartins/PruebasProyectoISPC/blob/main/image.png)
 <!-- 
 ## diaX:
 
