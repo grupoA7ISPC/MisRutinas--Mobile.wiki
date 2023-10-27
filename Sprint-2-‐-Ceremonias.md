@@ -23,7 +23,8 @@
 
 ## 26 de Octubre:
 
-* Leída de requerimientos del Sprint 2.
+* Leída de requerimientos del Sprint 2
+* Revisión Documento de Rubrica.
 * TK validación.
 * Creación y asignación de TK para CRUD básico funcional
-* proyección de producción de videos Aplicación y Testing
+* Proyección de producción de videos Aplicación y Testing
