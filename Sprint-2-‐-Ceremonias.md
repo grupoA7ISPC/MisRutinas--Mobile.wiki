@@ -28,3 +28,8 @@
 * TK validación.
 * Creación y asignación de TK para CRUD básico funcional
 * Proyección de producción de videos Aplicación y Testing
+
+![image](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/107326897/3834af3a-0f09-4e29-95f7-36d78fe25adf)
+![image](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/107326897/5b177be0-f76c-4fa5-a61d-7db3c2dbb660)
+
+
