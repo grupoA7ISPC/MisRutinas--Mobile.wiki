@@ -6,15 +6,15 @@
 
 ![screenshot](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/106170952/3702f6ea-37cc-4ee0-9326-d342a8bfbfde)
 
-<!-- 
-## diaX:
 
-* ítem
-* ítem
-* ítem
+## 22 de Octubre:
 
-![Captura de pantalla](url)
--->
+* Reunion de Scrum team y scrum master
+* Revisión de Crud clase, entrenador y socio
+* Creación y asignación de nuevas TK
+
+![Captura de pantalla](![image](https://github.com/grupoA7ISPC/MisRutinas--Mobile/assets/55470427/5c1fb03b-290c-4d13-82fa-bc1f6d9f7c2b)
+
 
 
 
