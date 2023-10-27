@@ -15,3 +15,15 @@
 
 ![Captura de pantalla](url)
 -->
+
+
+
+
+
+
+## 26 de Octubre:
+
+* Leída de requerimientos del Sprint 2.
+* TK validación.
+* Creación y asignación de TK para CRUD básico funcional
+* proyección de producción de videos Aplicación y Testing
