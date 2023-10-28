@@ -12,7 +12,7 @@ Link: [Ir al diagrama entidad relación en app.diagrams.net](https://app.diagram
 ***
 
 ## Modelo Relacional:
-![Modelo Relacional](https://github.com/grupoA7ISPC/MisRutinas--Mobile/blob/develop/documents/Modelo%20Relacional.png)
+![Modelo Relacional](https://github.com/grupoA7ISPC/MisRutinas--Mobile/blob/develop/documents/ModeloRelacional.png)
 
 ***
 
