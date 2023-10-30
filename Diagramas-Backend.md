@@ -1,5 +1,5 @@
 ## Diagrama Casos De Uso:
-![Diagrama Casos de uso](https://github.com/grupoA7ISPC/MisRutinas--Mobile/blob/develop/documents/Diagrama%20de%20Caso%20de%20Uso.drawio.png)
+![Diagrama Casos de uso](https://github.com/grupoA7ISPC/MisRutinas--Mobile/blob/develop/documents/DiagramadeCasodeUso.png)
 
 Link: [Ir al diagrama de casos de uso en app.diagrams.net](https://app.diagrams.net/#G1zfRonaN1CxveHrplKKOc_IyL-oe9H8Qu)
 
@@ -17,5 +17,5 @@ Link: [Ir al diagrama entidad relación en app.diagrams.net](https://app.diagram
 ***
 
 ### Diagrama de Clases:
-![Diagrama de Clases](https://github.com/grupoA7ISPC/MisRutinas--Mobile/blob/main/documents/DiagramaDeClases.jpg)
+![Diagrama de Clases](https://github.com/grupoA7ISPC/MisRutinas--Mobile/blob/main/documents/DiagramaDeClases.png)
 Link: [Ir al diagrama de clases en app.diagrams.net](https://app.diagrams.net/#G1GLkvtrM10WT5DtDx8YmFSCiwCf5O6RSe)
