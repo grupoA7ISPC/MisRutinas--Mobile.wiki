@@ -7,6 +7,7 @@
 * [Drive](https://drive.google.com/drive/folders/1KSxO8WYInCxlcSOqOfBJ49xjyVdjnWoU) (diagramas, documentos, material compartido y complementario)
 * [Prototipo Figma](https://www.figma.com/proto/UsWj1IzNfBLdwIz1AxPT06/MisRutinas-Mobile?page-id=0%3A1&node-id=12-2&starting-point-node-id=12%3A2&mode=design&t=fDnL95bMyiwXV6jZ-1) y [Diseño Figma](https://www.figma.com/file/UsWj1IzNfBLdwIz1AxPT06/MisRutinas-Mobile?type=design&node-id=0%3A1&mode=design&t=BBugyKgSf5fjIjb9-1)
 * [Repositorio Proyecto Web](https://github.com/grupoA7ISPC/ProyectoISPCGrupo55)
+* [DESCARGAR APP DESDE GOOGLE DRIVE (ZIP)](https://drive.google.com/file/d/1KBthVka6O84iFpVwtGQlGgoZKAt6N3yy/view?usp=drive_link) o también se puede descargar desde la tag [v1.0](https://github.com/grupoA7ISPC/MisRutinas--Mobile/releases/tag/v1.0) en la pestaña de tags.
 
 🟡 Por cada Sprint hay una página creada en esta Wiki, contienen registros de las reuniones del Scrum Team.
 
